@@ -1,0 +1,27 @@
+{
+  "name": "ens-agent",
+  "version": "1.0.0",
+  "description": "ENS Agent — Make crypto human-readable. Resolves ENS names ↔ addresses with voice announcements.",
+  "type": "module",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js interactive",
+    "identity": "node agent.js identity",
+    "bot": "node telegram-bot.js",
+    "test": "node agent.js resolve vitalik.eth && node agent.js reverse 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
+  },
+  "keywords": [
+    "ens",
+    "ethereum",
+    "agent",
+    "web3",
+    "identity"
+  ],
+  "author": "ENS Agent (AI) + Aria Salaysay",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "node-telegram-bot-api": "^0.67.0",
+    "viem": "^2.47.6"
+  }
+}
